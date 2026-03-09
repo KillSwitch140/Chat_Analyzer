@@ -1,0 +1,45 @@
+2022-01-03, 10:14 - Alice: Good morning!
+2022-01-03, 10:15 - Bob: Hey! How are you doing today?
+2022-01-03, 10:16 - Alice: Pretty good, just had coffee. Ready for the week
+2022-01-03, 10:18 - Bob: Same. Did you watch the game last night?
+2022-01-03, 10:20 - Alice: No I missed it, was it good?
+2022-01-03, 10:21 - Bob: It was amazing, last minute goal
+2022-01-03, 11:45 - Alice: <Media omitted>
+2022-01-03, 11:46 - Bob: Haha that's hilarious
+2022-01-04, 09:02 - Bob: Morning! Plans for today?
+2022-01-04, 09:10 - Alice: Got some errands to run. Maybe catch up later?
+2022-01-04, 09:11 - Bob: Sure sounds good
+2022-01-04, 14:30 - Alice: Done with errands finally
+2022-01-04, 14:32 - Bob: That was quick. Want to grab lunch?
+2022-01-04, 14:33 - Alice: Sure, where?
+2022-01-04, 14:35 - Bob: That new place on 5th street?
+2022-01-04, 14:36 - Alice: Perfect, see you at 1
+2022-01-05, 18:00 - Bob: Lunch was great btw
+2022-01-05, 18:05 - Alice: Yeah we should do that more often
+2022-01-06, 08:30 - Alice: Running late today, traffic is terrible
+2022-01-06, 08:32 - Bob: Take your time, no rush
+2022-01-07, 20:00 - Bob: Weekend plans?
+2022-01-07, 20:05 - Alice: Thinking of hiking, wanna join?
+2022-01-07, 20:06 - Bob: Absolutely, which trail?
+2022-01-07, 20:08 - Alice: The one near the lake, it's really nice this time of year
+2022-01-07, 20:09 - Bob: Sounds like a plan
+2022-01-08, 07:00 - Alice: Good morning! Ready?
+2022-01-08, 07:05 - Bob: Almost, give me 10 minutes
+2022-01-08, 07:15 - Bob: On my way
+2022-01-08, 13:30 - Alice: That hike was incredible
+2022-01-08, 13:32 - Bob: The view from the top was worth it
+2022-01-10, 09:00 - Alice: Back to the grind
+2022-01-10, 09:02 - Bob: Monday again already
+2022-01-10, 09:03 - Alice: Tell me about it
+2022-01-11, 21:00 - Bob: Did you finish that book you were reading?
+2022-01-11, 21:10 - Alice: Finally yes! It was so good
+2022-01-11, 21:11 - Bob: What was it about?
+2022-01-11, 21:15 - Alice: A mystery set in the 1920s, really well written
+2022-01-11, 21:17 - Bob: Send me the title, sounds interesting
+2022-01-12, 10:00 - Alice: How is the project going?
+2022-01-12, 10:05 - Bob: Slowly but making progress
+2022-01-12, 10:06 - Alice: You got this
+2022-01-13, 17:45 - Bob: Finally submitted the project
+2022-01-13, 17:46 - Alice: That is great news! Celebrate?
+2022-01-13, 17:48 - Bob: Definitely, pizza tonight?
+2022-01-13, 17:49 - Alice: Obviously yes
